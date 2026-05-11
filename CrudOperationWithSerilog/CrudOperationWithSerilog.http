@@ -1,0 +1,6 @@
+@CrudOperationWithSerilog_HostAddress = http://localhost:5098
+
+GET {{CrudOperationWithSerilog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
